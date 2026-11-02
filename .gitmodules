@@ -1,6 +1,6 @@
 [submodule "Groundstation/UnifiedOptitrackClients"]
 	path = Groundstation/UnifiedOptitrackClients
-	url = https://github.com/tudelft/UnifiedOptitrackClients/
+	url = git@github.com:tudelft/UnifiedOptitrackClients.git
 [submodule "Groundstation/relay/ext/pi-protocol"]
 	path = Groundstation/relay/ext/pi-protocol
-	url = https://github.com/tblaha/pi-protocol
+	url = git@github.com:tblaha/pi-protocol.git
